@@ -1,0 +1,9 @@
+,Unweighted,Survey-weighted
+recall,0.81,0.806
+precision,0.303,0.313
+f1,0.441,0.451
+specificity,0.682,0.745
+accuracy,0.701,0.753
+roc_auc,0.822,0.85
+pr_auc,0.422,0.428
+lift at top 10%,3.29,
